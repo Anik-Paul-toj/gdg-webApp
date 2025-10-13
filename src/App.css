@@ -9,6 +9,15 @@ body {
   overflow-x: hidden;
 }
 
+/* Scroll only when hovered */
+.hover-scroll {
+  overflow-y: hidden;
+}
+
+.hover-scroll:hover {
+  overflow-y: auto;
+}
+
 
 .transition-in .block {
   transform-origin: top;
