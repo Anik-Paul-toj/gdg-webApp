@@ -76,7 +76,27 @@ export const teamMembers: TeamMemberData[] = [
     isCore: true,
   },
 
-  // AI/ML Team
+  // Tech Team Lead
+  {
+    MemberName: "Anik Paul",
+    Role: "Tech Team Lead",
+    Image: AnikPic,
+    GithubLink: "https://github.com/Anik-Paul-toj",
+    LinkedinLink: "https://www.linkedin.com/in/anik-paul/",
+    isCore: true,
+  },
+
+  // Marketing Team Lead
+  {
+    MemberName: "Aniket De",
+    Role: "Marketing Team Lead",
+    Image: AniketDePic,
+    GithubLink: "https://github.com/aniket",
+    LinkedinLink: "https://www.linkedin.com/in/aniket-de/",
+    isCore: true,
+  },
+
+  // AI/ML Team Lead
   {
     MemberName: "Parthita Chattopadhyay",
     Role: "AI/ML Team Lead",
@@ -85,6 +105,37 @@ export const teamMembers: TeamMemberData[] = [
     LinkedinLink: "https://www.linkedin.com/in/parthita-chattopadhyay/",
     isCore: true,
   },
+
+  // Cloud Team Lead
+  {
+    MemberName: "Saikat Mondal",
+    Role: "Cloud Team Lead",
+    Image: SaikatPic,
+    GithubLink: "https://github.com/saikat",
+    LinkedinLink: "https://www.linkedin.com/in/saikat-mondal/",
+    isCore: true,
+  },
+
+  // Design Team Lead
+  {
+    MemberName: "Debopriya Mullick",
+    Role: "Design Team Lead",
+    Image: DebopriyaPic,
+    GithubLink: "https://github.com/debopriya",
+    LinkedinLink: "https://www.linkedin.com/in/debopriya-mullick/",
+    isCore: true,
+  },
+
+  // Management Team Lead
+  {
+    MemberName: "Sneha Patra",
+    Role: "Management Team Lead",
+    Image: SnehaPatraPic,
+    GithubLink: "https://github.com/sneha",
+    LinkedinLink: "https://www.linkedin.com/in/sneha-patra/",
+    isCore: true,
+  },
+
   {
     MemberName: "Samima Nasrin",
     Role: "AI/ML Team - Core Member",
@@ -134,15 +185,7 @@ export const teamMembers: TeamMemberData[] = [
     isCore: false,
   },
 
-  // Cloud Team
-  {
-    MemberName: "Saikat Mondal",
-    Role: "Cloud Team Lead",
-    Image: SaikatPic,
-    GithubLink: "https://github.com/saikat",
-    LinkedinLink: "https://www.linkedin.com/in/saikat-mondal/",
-    isCore: true,
-  },
+  // Cloud Team - Core Members
   {
     MemberName: "Sagnik Nayek",
     Role: "Cloud Team - Core Member",
@@ -200,15 +243,7 @@ export const teamMembers: TeamMemberData[] = [
     isCore: false,
   },
 
-  // Design Team
-  {
-    MemberName: "Debopriya Mullick",
-    Role: "Design Team Lead",
-    Image: DebopriyaPic,
-    GithubLink: "https://github.com/debopriya",
-    LinkedinLink: "https://www.linkedin.com/in/debopriya-mullick/",
-    isCore: true,
-  },
+  // Design Team - Core Members
   {
     MemberName: "Priyasha Das",
     Role: "Design Team - Core Member",
@@ -258,18 +293,10 @@ export const teamMembers: TeamMemberData[] = [
     isCore: false,
   },
 
-  // Management Team
-  {
-    MemberName: "Sneha Patra",
-    Role: "Management Team Lead",
-    Image: SnehaPatraPic,
-    GithubLink: "https://github.com/sneha",
-    LinkedinLink: "https://www.linkedin.com/in/sneha-patra/",
-    isCore: true,
-  },
+  // Management Team - Core Members
   {
     MemberName: "Pranay Chatterjee",
-    Role: "Management Team Lead",
+    Role: "Management Team - Core Member",
     Image: PranayPic,
     GithubLink: "https://github.com/pranay",
     LinkedinLink: "https://www.linkedin.com/in/pranay-chatterjee/",
@@ -324,18 +351,10 @@ export const teamMembers: TeamMemberData[] = [
     isCore: true,
   },
 
-  // Marketing Team
-  {
-    MemberName: "Aniket De",
-    Role: "Marketing Team Lead",
-    Image: AniketDePic,
-    GithubLink: "https://github.com/aniket",
-    LinkedinLink: "https://www.linkedin.com/in/aniket-de/",
-    isCore: true,
-  },
+  // Marketing Team - Core Members
   {
     MemberName: "Sushil Sharma",
-    Role: "Marketing Team Lead",
+    Role: "Marketing Team - Core Member",
     Image: SushilPic,
     GithubLink: "https://github.com/sushil",
     LinkedinLink: "https://www.linkedin.com/in/sushil-sharma/",
@@ -374,15 +393,7 @@ export const teamMembers: TeamMemberData[] = [
     isCore: false,
   },
 
-  // Tech Team
-  {
-    MemberName: "Anik Paul",
-    Role: "Tech Team Lead",
-    Image: AnikPic,
-    GithubLink: "https://github.com/Anik-Paul-toj",
-    LinkedinLink: "https://www.linkedin.com/in/anik-paul/",
-    isCore: true,
-  },
+  // Tech Team - Core Members
   {
     MemberName: "Priyunshu Saha",
     Role: "Tech Team - Core Member",
