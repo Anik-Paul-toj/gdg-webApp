@@ -12,10 +12,10 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import am1 from "../assets/amongus1.png";
 import am2 from "../assets/amongus2.png";
 import am3 from "../assets/amongus3.png";
-import redcircle from "../assets/redcircle.png";
 import { Link } from "react-router-dom";
 import Squares from "./Squares";
 import AmongUsButton from "./AmongUsButton";
+import DecryptedText from "./DecryptedText";
 
 const MemoizedFaRegSquare = memo(FaRegSquare);
 
@@ -295,17 +295,18 @@ const HeroSection = () => {
         ))}
       </div>
 
-      {/* BPPIMT with anchored red circle exactly above */}
+      {/* BPPIMT title (red circle removed) */}
       <div className="relative flex flex-col items-center justify-center z-10">
-        <motion.img
-          src={redcircle}
-          alt="red_circle"
-          animate={{ y: [0, -12, 0] }}
-          transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute -top-[34vw] sm:-top-[2vw] left-1/44 -translate-x-[90%] w-[110vw] sm:w-[40vw] z-0 pointer-events-none"
-        />
         <div className="relative z-10 uppercase text-[10vw] sm:text-[8vw] font-GSD_Regular leading-none mb-10 text-center font-extrabold">
-          BPPIMT
+          <DecryptedText
+            text="BPPIMT"
+            speed={100}
+            maxIterations={15}
+            sequential
+            revealDirection="start"
+            useOriginalCharsOnly={false}
+            animateOn="both"
+          />
         </div>
       </div>
 
