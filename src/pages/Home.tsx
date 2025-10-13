@@ -1,5 +1,4 @@
-import { HeroSection, Event, Footer } from "../components/index";
-import Team from "../pages/Team"
+import { HeroSection, Event, TeamSection, Footer } from "../components/index";
 
 function Home() {
   return (
@@ -7,7 +6,7 @@ function Home() {
       <div className="w-full min-h-screen">
         <HeroSection />
         <Event />
-        <Team />
+        <TeamSection />
         <Footer />
       </div>
     </>

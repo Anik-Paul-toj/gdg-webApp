@@ -2,6 +2,7 @@ import Navbar from "./Navbar"
 import Transition from "./Transition"
 import Footer from "./Footer"
 import TeamMember from "./TeamMember"
+import TeamSection from "./TeamSection"
 import HeroSection from "./HeroSection"
 import Event from "./Event"
 import Articles from "./Articles"
@@ -14,6 +15,7 @@ export {
   Navbar,
   Transition,
   TeamMember,
+  TeamSection,
   Footer,
   HeroSection,
   Event,
