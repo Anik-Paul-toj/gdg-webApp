@@ -14,6 +14,7 @@ import am2 from "../assets/amongus2.png";
 import am3 from "../assets/amongus3.png";
 import redcircle from "../assets/redcircle.png";
 import { Link } from "react-router-dom";
+import Squares from "./Squares";
 import AmongUsButton from "./AmongUsButton";
 
 const MemoizedFaRegSquare = memo(FaRegSquare);
@@ -155,10 +156,21 @@ const HeroSection = () => {
       initial={{ opacity: 0, translateY: 20 }}
       animate={{ opacity: 1, translateY: 0 }}
       transition={{ duration: 0.8, ease: "easeOut" }}
-      className="relative w-full min-h-screen font-GSD_Regular flex items-center justify-center flex-col overflow-hidden"
+      className="relative w-full min-h-screen font-GSD_Regular flex items-center justify-center flex-col overflow-hidden bg-white"
     >
+      {/* Squares grid background */}
+      <div className="absolute inset-0 z-0">
+        <Squares
+          direction="down"
+          speed={0.1}
+          squareSize={70}
+          borderColor="#C8C3C1"
+          hoverFillColor="#ea4335"
+          hoverColors={["#4285f4", "#34a853", "#f9ab00", "#ea4335"]}
+        />
+      </div>
       {/* Starfield background (kept subtle to preserve existing artwork) */}
-      <div className="absolute inset-0 z-0 pointer-events-none">
+      <div className="absolute inset-0 z-[1] pointer-events-none">
         {stars.map((star) => (
           <motion.div
             key={star.id}
@@ -177,7 +189,7 @@ const HeroSection = () => {
           key={s.id}
           src={s.img}
           alt="amongus"
-          className="absolute select-none pointer-events-none z-0"
+          className="absolute select-none pointer-events-none z-[1]"
           style={{ width: `${s.sizeVw}vw` }}
           initial={{ left: s.lefts[0], top: s.tops[0], rotate: 0 }}
           animate={{ left: s.lefts, top: s.tops, rotate: s.rotate }}
