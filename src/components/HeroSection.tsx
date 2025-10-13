@@ -300,7 +300,7 @@ const HeroSection = () => {
         <div className="relative z-10 uppercase text-[10vw] sm:text-[8vw] font-GSD_Regular leading-none mb-10 text-center font-extrabold">
           <DecryptedText
             text="BPPIMT"
-            speed={100}
+            speed={185}
             maxIterations={15}
             sequential
             revealDirection="start"
