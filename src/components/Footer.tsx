@@ -184,7 +184,7 @@ function Footer() {
       {/* Copyright Section */}
       <div className="relative bottom-0 border-t border-black w-full bg-white py-4 px-[5vw] mt-8 md:mt-12">
         <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-          <p className="text-gray-700 text-sm md:text-base">2025 ©GDGC VIIT</p>
+          <p className="text-gray-700 text-sm md:text-base">© GDGC BPPIMT 2025-26</p>
           <div className="flex items-center">
             <img
               src={footer_logo}

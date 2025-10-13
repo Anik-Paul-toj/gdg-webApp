@@ -41,7 +41,7 @@ const Navbar = () => {
       {/* Logo Section */}
       <div className="flex items-center">
         <button onClick={() => navigate("/")}>
-          <img src={Logo} alt="GDG logo" className="h-8 mr-2" />
+          <img src={Logo} alt="GDG logo" className="h-12 mr-2" />
         </button>
       </div>
 
