@@ -3,10 +3,26 @@ import { useNavigate, useLocation } from "react-router-dom";
 import { AiOutlineMenu, AiOutlineClose } from "react-icons/ai";
 import Logo from "/images/Header_Logo.svg";
 
+// Color palette for randomized buttons
+const BUTTON_COLORS = [
+  { bg: '#4285f4', hover: '#3367d6', text: 'white' }, // Blue 500
+  { bg: '#34a853', hover: '#2d8f47', text: 'white' }, // Green 500
+  { bg: '#f9ab00', hover: '#e09a00', text: 'white' }, // Yellow 600
+  { bg: '#ea4335', hover: '#d33b2c', text: 'white' }, // Red 500
+];
+
+// Function to get random colors for buttons
+const getRandomButtonColors = () => {
+  const loginColor = BUTTON_COLORS[Math.floor(Math.random() * BUTTON_COLORS.length)];
+  const signupColor = BUTTON_COLORS[Math.floor(Math.random() * BUTTON_COLORS.length)];
+  return { loginColor, signupColor };
+};
+
 const Navbar = () => {
   const navigate = useNavigate();
   const location = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [buttonColors, setButtonColors] = useState(() => getRandomButtonColors());
 
   useEffect(() => {
     setMenuOpen(false); // Close menu when location changes
@@ -14,6 +30,10 @@ const Navbar = () => {
 
   const toggleMenu = () => {
     setMenuOpen(!menuOpen);
+  };
+
+  const regenerateColors = () => {
+    setButtonColors(getRandomButtonColors());
   };
 
   return (
@@ -61,14 +81,46 @@ const Navbar = () => {
         {/* Login/Signup Buttons */}
         <div className="flex space-x-3 ml-4">
           <button
-            className="px-4 py-2 text-gray-800 border border-gray-300 rounded-md hover:bg-gray-50 transition-colors"
-            onClick={() => console.log("Login clicked")}
+            className="px-4 py-2 rounded-md transition-all duration-300 hover:scale-105 hover:shadow-lg"
+            style={{
+              backgroundColor: buttonColors.loginColor.bg,
+              color: buttonColors.loginColor.text,
+              border: `2px solid ${buttonColors.loginColor.bg}`,
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.backgroundColor = buttonColors.loginColor.hover;
+              e.currentTarget.style.borderColor = buttonColors.loginColor.hover;
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.backgroundColor = buttonColors.loginColor.bg;
+              e.currentTarget.style.borderColor = buttonColors.loginColor.bg;
+            }}
+            onClick={() => {
+              console.log("Login clicked");
+              regenerateColors();
+            }}
           >
             Login
           </button>
           <button
-            className="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors"
-            onClick={() => console.log("Signup clicked")}
+            className="px-4 py-2 rounded-md transition-all duration-300 hover:scale-105 hover:shadow-lg"
+            style={{
+              backgroundColor: buttonColors.signupColor.bg,
+              color: buttonColors.signupColor.text,
+              border: `2px solid ${buttonColors.signupColor.bg}`,
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.backgroundColor = buttonColors.signupColor.hover;
+              e.currentTarget.style.borderColor = buttonColors.signupColor.hover;
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.backgroundColor = buttonColors.signupColor.bg;
+              e.currentTarget.style.borderColor = buttonColors.signupColor.bg;
+            }}
+            onClick={() => {
+              console.log("Signup clicked");
+              regenerateColors();
+            }}
           >
             Signup
           </button>
@@ -154,18 +206,46 @@ const Navbar = () => {
         {/* Mobile Login/Signup Buttons */}
         <div className="flex flex-col space-y-4 mt-8">
           <button
-            className="px-6 py-3 text-white border border-white rounded-md hover:bg-white hover:text-gray-800 transition-colors text-xl"
+            className="px-6 py-3 rounded-md transition-all duration-300 hover:scale-105 hover:shadow-lg text-xl"
+            style={{
+              backgroundColor: buttonColors.loginColor.bg,
+              color: buttonColors.loginColor.text,
+              border: `2px solid ${buttonColors.loginColor.bg}`,
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.backgroundColor = buttonColors.loginColor.hover;
+              e.currentTarget.style.borderColor = buttonColors.loginColor.hover;
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.backgroundColor = buttonColors.loginColor.bg;
+              e.currentTarget.style.borderColor = buttonColors.loginColor.bg;
+            }}
             onClick={() => {
               console.log("Login clicked");
+              regenerateColors();
               toggleMenu();
             }}
           >
             Login
           </button>
           <button
-            className="px-6 py-3 bg-white text-gray-800 rounded-md hover:bg-gray-100 transition-colors text-xl"
+            className="px-6 py-3 rounded-md transition-all duration-300 hover:scale-105 hover:shadow-lg text-xl"
+            style={{
+              backgroundColor: buttonColors.signupColor.bg,
+              color: buttonColors.signupColor.text,
+              border: `2px solid ${buttonColors.signupColor.bg}`,
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.backgroundColor = buttonColors.signupColor.hover;
+              e.currentTarget.style.borderColor = buttonColors.signupColor.hover;
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.backgroundColor = buttonColors.signupColor.bg;
+              e.currentTarget.style.borderColor = buttonColors.signupColor.bg;
+            }}
             onClick={() => {
               console.log("Signup clicked");
+              regenerateColors();
               toggleMenu();
             }}
           >
