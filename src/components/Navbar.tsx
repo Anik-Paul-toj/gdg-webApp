@@ -77,54 +77,6 @@ const Navbar = () => {
         >
           Contact Us
         </button>
-        
-        {/* Login/Signup Buttons */}
-        <div className="flex space-x-3 ml-4">
-          <button
-            className="px-4 py-2 rounded-md transition-all duration-300 hover:scale-105 hover:shadow-lg"
-            style={{
-              backgroundColor: buttonColors.loginColor.bg,
-              color: buttonColors.loginColor.text,
-              border: `2px solid ${buttonColors.loginColor.bg}`,
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.backgroundColor = buttonColors.loginColor.hover;
-              e.currentTarget.style.borderColor = buttonColors.loginColor.hover;
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.backgroundColor = buttonColors.loginColor.bg;
-              e.currentTarget.style.borderColor = buttonColors.loginColor.bg;
-            }}
-            onClick={() => {
-              console.log("Login clicked");
-              regenerateColors();
-            }}
-          >
-            Login
-          </button>
-          <button
-            className="px-4 py-2 rounded-md transition-all duration-300 hover:scale-105 hover:shadow-lg"
-            style={{
-              backgroundColor: buttonColors.signupColor.bg,
-              color: buttonColors.signupColor.text,
-              border: `2px solid ${buttonColors.signupColor.bg}`,
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.backgroundColor = buttonColors.signupColor.hover;
-              e.currentTarget.style.borderColor = buttonColors.signupColor.hover;
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.backgroundColor = buttonColors.signupColor.bg;
-              e.currentTarget.style.borderColor = buttonColors.signupColor.bg;
-            }}
-            onClick={() => {
-              console.log("Signup clicked");
-              regenerateColors();
-            }}
-          >
-            Signup
-          </button>
-        </div>
       </div>
 
       {/* Mobile Hamburger Icon */}
