@@ -75,7 +75,7 @@ function Footer() {
           <ul className="space-y-4 relative flex flex-col items-center left-[6%] md:items-start">
             <li className="instagram">
               <Link
-                to="https://www.instagram.com/gdgc_viit/"
+                to="https://www.instagram.com/gdgc_bppimt/"
                 className="linkWrap style-4"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -99,7 +99,7 @@ function Footer() {
             </li>
             <li className="linkedin">
               <Link
-                to="https://www.linkedin.com/company/gdg-oncampus-viit/posts/?feedView=all"
+                to="https://www.linkedin.com/company/gdg-oncampus-bppimt/posts/?feedView=all"
                 className="linkWrap style-4"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -123,7 +123,7 @@ function Footer() {
             </li>
             <li className="github">
               <Link
-                to="https://github.com/GDG-Oncampus-VIIT-24"
+                to="https://github.com/GDG-Oncampus-BPPIMT"
                 className="linkWrap style-4"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -147,7 +147,7 @@ function Footer() {
             </li>
             <li className="email">
               <Link
-                to="https://mail.google.com/mail/?view=cm&fs=1&to=dscviit@gmail.com"
+                to="https://mail.google.com/mail/?view=cm&fs=1&to=gdgbppimt@gmail.com"
                 className="linkWrap style-4"
                 target="_blank"
                 rel="noopener noreferrer"

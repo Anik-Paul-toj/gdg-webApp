@@ -333,7 +333,7 @@ const HeroSection = () => {
       </motion.div>
 
       {/* Animated Call-to-Action Button */}
-      <Link to="https://gdg.community.dev/gdg-on-campus-vignans-institute-of-information-technology-visakhapatnam-india/">
+      <Link to="https://gdg.community.dev/gdg-on-campus-bppimt-kolkata-india/">
         <motion.div
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
