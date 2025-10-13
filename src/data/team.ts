@@ -53,7 +53,7 @@ import OwaisPic from "../assets/Profile image/Screenshot_20251007_232103_Gallery
 import SagnikMaitraPic from "../assets/Profile image/GDG PFP - Sagnik Maitra.jpg";
 import WasimPic from "../assets/Profile image/IMG_20241213_195723 - Wasim Showan.jpg";
 import SubhroPic from "../assets/Profile image/IMG_20251007_232200 - Subhro Maitra.jpg";
-import AnikPic from "../assets/Profile image/WhatsApp Image 2025-10-09 at 17.08.52_789a273b - ANIK CSE3027.jpg";
+import AnikPic from "../assets/Profile image/anik-paul.jpg";
 import OotsoPic from "../assets/Profile image/IMG_20231016_091948_379 - Ootso Dhar chowdhury.jpg";
 
 export interface TeamMemberData {
