@@ -26,7 +26,7 @@ const Navbar = () => {
       </div>
 
       {/* Desktop Links */}
-      <div className="hidden md:flex space-x-8 text-lg">
+      <div className="hidden md:flex items-center space-x-8 text-lg">
         <button
           className="nav-links text-gray-800 relative"
           onClick={() => navigate("/")}
@@ -57,6 +57,22 @@ const Navbar = () => {
         >
           Contact Us
         </button>
+        
+        {/* Login/Signup Buttons */}
+        <div className="flex space-x-3 ml-4">
+          <button
+            className="px-4 py-2 text-gray-800 border border-gray-300 rounded-md hover:bg-gray-50 transition-colors"
+            onClick={() => console.log("Login clicked")}
+          >
+            Login
+          </button>
+          <button
+            className="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors"
+            onClick={() => console.log("Signup clicked")}
+          >
+            Signup
+          </button>
+        </div>
       </div>
 
       {/* Mobile Hamburger Icon */}
@@ -134,6 +150,28 @@ const Navbar = () => {
         >
           Contact Us
         </button>
+        
+        {/* Mobile Login/Signup Buttons */}
+        <div className="flex flex-col space-y-4 mt-8">
+          <button
+            className="px-6 py-3 text-white border border-white rounded-md hover:bg-white hover:text-gray-800 transition-colors text-xl"
+            onClick={() => {
+              console.log("Login clicked");
+              toggleMenu();
+            }}
+          >
+            Login
+          </button>
+          <button
+            className="px-6 py-3 bg-white text-gray-800 rounded-md hover:bg-gray-100 transition-colors text-xl"
+            onClick={() => {
+              console.log("Signup clicked");
+              toggleMenu();
+            }}
+          >
+            Signup
+          </button>
+        </div>
       </div>
     </nav>
   );
