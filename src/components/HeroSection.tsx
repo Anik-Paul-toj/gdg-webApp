@@ -195,7 +195,7 @@ const HeroSection = () => {
       </div>
 
       <div className="uppercase text-[8vw] sm:text-[6vw] font-GSD_Regular leading-none mb-10 text-center">
-        VIIT
+        BPPIMT
       </div>
 
       <div className="font-GSD-Regular text-[4vw] sm:text-[20px] w-[80vw] sm:w-[50vw] leading-none mb-10 text-center text-grey-700">
