@@ -10,6 +10,7 @@ import FeedbackForm from "./Feedback"
 import IndividualPastEvent from "./IndividualPastEvent"
 import IndividualUpcomingEvent from "./IndividualUpcomingEvents"
 import AmongUsButton from "./AmongUsButton"
+import ScrollProgress from "./ScrollProgress"
 
 export {
   Navbar,
@@ -23,5 +24,6 @@ export {
   FeedbackForm,
   IndividualPastEvent,
   IndividualUpcomingEvent,
-  AmongUsButton
+  AmongUsButton,
+  ScrollProgress
 };

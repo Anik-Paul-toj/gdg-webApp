@@ -1,5 +1,5 @@
 import { Routes, Route, useLocation } from "react-router-dom";
-import { Navbar, Footer, Articles, FeedbackForm, IndividualPastEvent, IndividualUpcomingEvent } from "./components/index.ts";
+import { Navbar, Footer, Articles, FeedbackForm, IndividualPastEvent, IndividualUpcomingEvent, ScrollProgress } from "./components/index.ts";
 import {Home, Team , Events } from "./pages/index.ts"
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
@@ -30,6 +30,7 @@ function App() {
 
   return (
     <>
+      <ScrollProgress />
       <Navbar />
       <Routes location={location} key={location.pathname}>
         <Route index element={<Home />} />
