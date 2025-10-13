@@ -3,7 +3,7 @@ import ProtyoyPic from "../assets/Profile image/Protyoy.jpeg";
 
 // AI/ML Team
 import SamimaPic from "../assets/Profile image/photo - Samima Nasrin.jpeg";
-import ParthitaPic from "../assets/Profile image/IMG_20251008_191600_672 - PARTHITA CSE3086.jpg";
+import ParthitaPic from "../assets/Profile image/IMG_20251008_191600_672_-_PARTHITA_CSE3086.jpg";
 import SayanPic from "../assets/Profile image/IMG_20240620_114242 - Sayan Jana.jpg";
 import SinjiniPic from "../assets/Profile image/WhatsApp Image 2025-10-08 at 8.43.33 PM - Sinjini Ghosal.jpeg";
 import RaktikPic from "../assets/Profile image/photo - Raktik Ghosh.jpg";
@@ -14,7 +14,7 @@ import SandipanPic from "../assets/Profile image/Screenshot 2025-10-09 233717 - 
 import SagnikNayekPic from "../assets/Profile image/jpg_pic_-_Sagnik_Nayek.jpg";
 import DebolinaPic from "../assets/Profile image/IMG_20251008_022515_130 - Debolina.webp";
 import AaryanPic from "../assets/Profile image/IMG-20251008-WA0016 - Aaryan Kumar.jpg";
-import SaikatPic from "../assets/Profile image/ssss - Saikat Mondal.jpeg";
+import SaikatPic from "../assets/Profile image/ssss_-_Saikat_Mondal.jpg";
 import AmbishPic from "../assets/Profile image/Profile_pic - Ambrish Tiwari.png";
 import KingshukPic from "../assets/Profile image/IMG_20251003_021557 - KINGSHUK ADHIKARI CSE4162.jpg";
 import SantorshiPic from "../assets/Profile image/IMG-20250823-WA0076 - Santorshi Ghosh.jpg";
@@ -44,7 +44,7 @@ import AdrishPic from "../assets/Profile image/IMG_20251007_233205 - Adrish Basa
 import AadiptoPic from "../assets/Profile image/my pic - Aadipto Ghosh.jpg";
 import SushilPic from "../assets/Profile image/IMG-20250703-WA0043 - Sushil Sharma.jpg";
 import JunaidPic from "../assets/Profile image/IMG_20251008_093658 - Junaid Mollah.jpg";
-import AniketDePic from "../assets/Profile image/WhatsApp Image 2025-10-08 at 10.59.04 - Aniket De.jpeg";
+import AniketDePic from "../assets/Profile image/WhatsApp_Image_2025-10-08_at_10.59.04_-_Aniket_De.jpg";
 import SnehaRoyPic from "../assets/Profile image/SNEHA - Usuf Shaikh.jpg";
 
 // Tech Team
