@@ -1,15 +1,18 @@
-import { useState, useEffect, memo } from "react";
+import { useState, useEffect, memo, useMemo } from "react";
 import { FaRegSquare } from "react-icons/fa6";
 import p1 from "/images/left_kite.svg";
 import p2 from "/images/right_kite.svg";
 import p3 from "/images/planets.svg";
 import p4 from "/images/boysitting.svg";
-import p5 from "/images/cloud_1.svg";
 import p6 from "/images/cloud_2.svg";
 import p7 from "/images/cloud_3.svg";
 import p8 from "/images/react_icon.svg";
 import p9 from "/images/programming.svg";
 import { motion, useScroll, useTransform } from "framer-motion";
+import am1 from "../assets/amongus1.png";
+import am2 from "../assets/amongus2.png";
+import am3 from "../assets/amongus3.png";
+import redcircle from "../assets/redcircle.png";
 import { Link } from "react-router-dom";
 import AmongUsButton from "./AmongUsButton";
 
@@ -84,6 +87,69 @@ const HeroSection = () => {
   const scale = useTransform(scrollYProgress, [0, 1], [1, 1.5]);
   const rotate = useTransform(scrollYProgress, [0, 1], [0, 360]);
 
+  // Simple starfield positions
+  const stars = Array.from({ length: 28 }).map((_, i) => ({
+    id: i,
+    left: `${(i * 37) % 100}%`,
+    top: `${(i * 53) % 100}%`,
+    size: i % 3 === 0 ? 3 : i % 3 === 1 ? 2 : 1,
+    delay: (i % 10) * 0.4,
+  }));
+
+  // Randomized Among Us sprite paths (non-repeating, sometimes offscreen)
+  const amongSprites = useMemo(() => {
+    const rand = (min: number, max: number) => Math.random() * (max - min) + min;
+    const edges = ["left", "right", "top", "bottom"] as const;
+
+    const startFromEdge = (edge: typeof edges[number]) => {
+      switch (edge) {
+        case "left":
+          return { x: "-15vw", y: `${rand(0, 100)}vh` };
+        case "right":
+          return { x: "115vw", y: `${rand(0, 100)}vh` };
+        case "top":
+          return { x: `${rand(0, 100)}vw`, y: "-15vh" };
+        case "bottom":
+          return { x: `${rand(0, 100)}vw`, y: "115vh" };
+      }
+    };
+
+    const exitToEdge = (edge: typeof edges[number]) => {
+      switch (edge) {
+        case "left":
+          return { x: "-20vw", y: `${rand(0, 100)}vh` };
+        case "right":
+          return { x: "120vw", y: `${rand(0, 100)}vh` };
+        case "top":
+          return { x: `${rand(0, 100)}vw`, y: "-20vh" };
+        case "bottom":
+          return { x: `${rand(0, 100)}vw`, y: "120vh" };
+      }
+    };
+
+    const sprites = Array.from({ length: 3 }).map((_, i) => {
+      const startEdge = edges[i % edges.length];
+      const exitEdge = edges[(i + 1 + Math.floor(rand(0, 3))) % edges.length];
+      const start = startFromEdge(startEdge);
+      const mid1 = { x: `${rand(5, 95)}vw`, y: `${rand(5, 95)}vh` };
+      const mid2 = { x: `${rand(0, 100)}vw`, y: `${rand(0, 100)}vh` };
+      const exit = exitToEdge(exitEdge);
+
+      return {
+        id: `ams-${i}`,
+        img: [am1, am2, am3][Math.floor(rand(0, 3))],
+        sizeVw: rand(5, 9),
+        lefts: [start.x, mid1.x, mid2.x, exit.x],
+        tops: [start.y, mid1.y, mid2.y, exit.y],
+        rotate: [0, rand(-20, 20), rand(-30, 30), 0],
+        duration: rand(14, 24),
+        delay: rand(0, 6),
+      };
+    });
+
+    return sprites;
+  }, []);
+
   return (
     <motion.div
       initial={{ opacity: 0, translateY: 20 }}
@@ -91,6 +157,33 @@ const HeroSection = () => {
       transition={{ duration: 0.8, ease: "easeOut" }}
       className="relative w-full min-h-screen font-GSD_Regular flex items-center justify-center flex-col overflow-hidden"
     >
+      {/* Starfield background (kept subtle to preserve existing artwork) */}
+      <div className="absolute inset-0 z-0 pointer-events-none">
+        {stars.map((star) => (
+          <motion.div
+            key={star.id}
+            initial={{ opacity: 0.2 }}
+            animate={{ opacity: [0.2, 1, 0.2] }}
+            transition={{ duration: 2.5, repeat: Infinity, delay: star.delay, ease: "easeInOut" }}
+            style={{ left: star.left, top: star.top, width: star.size, height: star.size }}
+            className="absolute rounded-full bg-white/80"
+          />
+        ))}
+      </div>
+
+      {/* Chaotic Among Us sprites drifting with random, non-repeating paths */}
+      {amongSprites.map((s) => (
+        <motion.img
+          key={s.id}
+          src={s.img}
+          alt="amongus"
+          className="absolute select-none pointer-events-none z-0"
+          style={{ width: `${s.sizeVw}vw` }}
+          initial={{ left: s.lefts[0], top: s.tops[0], rotate: 0 }}
+          animate={{ left: s.lefts, top: s.tops, rotate: s.rotate }}
+          transition={{ duration: s.duration, repeat: Infinity, ease: "easeInOut", delay: s.delay }}
+        />
+      ))}
       {/* Left Kite with continuous up/down and left/right motion */}
       <motion.img
         src={p1}
@@ -118,6 +211,7 @@ const HeroSection = () => {
         transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
         className="absolute top-[12%] right-[10%] w-[15vw] sm:w-[8vw]"
       />
+
       <motion.img
         src={p4}
         alt="boy_sitting"
@@ -125,14 +219,6 @@ const HeroSection = () => {
         animate={{ y: [0, -10, 0] }}
         transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
         className="absolute bottom-[0%] left-[0%] w-[30vw] sm:w-[18vw]"
-      />
-      <motion.img
-        src={p5}
-        alt="Cloud_1"
-        style={{ scale }}
-        animate={{ y: [0, 15, 0] }}
-        transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute top-[20%] md:top-[8%] md:left-[40%] w-[40vw] sm:w-[22vw]"
       />
       <motion.img
         src={p6}
@@ -182,8 +268,10 @@ const HeroSection = () => {
         className="absolute bottom-[0%] right-[0%] w-[30vw] sm:w-[22vw]"
       />
 
+      {/* Removed red crewmate and grey spaceship per request */}
+
       {/* Title Section */}
-      <div className="text-[9vw] sm:text-[7vw] flex justify-center items-center leading-none mb-0 text-center mt-20 w-[90%] sm:w-[69%] mx-auto">
+      <div className="text-[9vw] sm:text-[7vw] flex justify-center items-center leading-none mb-0 text-center mt-20 w-[90%] sm:w-[69%] mx-auto z-10">
         {titleLetters.map((item, index) => (
           <span
             key={index}
@@ -195,11 +283,21 @@ const HeroSection = () => {
         ))}
       </div>
 
-      <div className="uppercase text-[8vw] sm:text-[6vw] font-GSD_Regular leading-none mb-10 text-center">
-        BPPIMT
+      {/* BPPIMT with anchored red circle exactly above */}
+      <div className="relative flex flex-col items-center justify-center z-10">
+        <motion.img
+          src={redcircle}
+          alt="red_circle"
+          animate={{ y: [0, -12, 0] }}
+          transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+          className="absolute -top-[30vw] sm:-top-[1.3vw] left-1/44 -translate-x-[90%] w-[85vw] sm:w-[32vw] z-10 pointer-events-none"
+        />
+        <div className="uppercase text-[8vw] sm:text-[6vw] font-GSD_Regular leading-none mb-10 text-center">
+          BPPIMT
+        </div>
       </div>
 
-      <div className="font-GSD-Regular text-[4vw] sm:text-[20px] w-[80vw] sm:w-[50vw] leading-none mb-10 text-center text-grey-700">
+      <div className="font-GSD-Regular text-[4vw] sm:text-[20px] w-[80vw] sm:w-[50vw] leading-none mb-10 text-center text-grey-700 z-10">
         By offering seminars, mentorship initiatives, and forums for exchanging
         insights, we strive to foster a community that embraces lifelong
         learning and the sharing of knowledge.
@@ -207,7 +305,7 @@ const HeroSection = () => {
 
       {/* Animated Icons Row */}
       <motion.div
-        className="font-GSD-Regular text-[3.5vw] sm:text-[1vw] w-[90%] sm:w-[85%] flex items-center justify-center mb-8 text-grey-700"
+        className="font-GSD-Regular text-[3.5vw] sm:text-[1vw] w-[90%] sm:w-[85%] flex items-center justify-center mb-8 text-grey-700 z-10"
         style={{ scale }}
       >
         <span className="px-4 text-grey-700">LEARN</span>
@@ -226,7 +324,7 @@ const HeroSection = () => {
         <motion.div
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          className="transition-transform duration-300 ease-in-out"
+          className="transition-transform duration-300 ease-in-out z-10"
         >
           <AmongUsButton />
         </motion.div>
