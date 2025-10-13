@@ -1,5 +1,5 @@
 import MOTImage from "../assets/mot.svg";
-import { useEffect, useRef, useState, lazy, Suspense } from "react";
+import { useEffect, useState, lazy, Suspense } from "react";
 import { coreTeamMembers, juniorTeamMembers } from "../data/team";
 
 const TeamMember = lazy(() => import("../components/TeamMember"));
@@ -7,7 +7,6 @@ const TeamMember = lazy(() => import("../components/TeamMember"));
 const Team = () => {
 
   const [matches, setMatches] = useState(window.matchMedia("(min-width: 768px)").matches);
-  const parentDiv = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const handler = (e: MediaQueryListEvent) => setMatches(e.matches);
@@ -18,63 +17,45 @@ const Team = () => {
     };
   }, [matches]);
 
-  useEffect(() => {
-    const updateHeight = () => {
-      if (parentDiv.current && matches) {
-        // Ensure the height is set initially if not already set
-        if (!parentDiv.current.style.height) {
-          parentDiv.current.style.height = `${parentDiv.current.offsetHeight}px`;
-        }
-        const currentHeight = parseFloat(parentDiv.current.style.height);
-        parentDiv.current.style.height = `calc(${currentHeight}px - 100vh)`;
-      } else {
-        parentDiv.current?.style.removeProperty('height');
-      }
-    };
-  
-    // Run the updateHeight function initially
-    updateHeight();
-  
-    // Add event listener for window resize
-    window.addEventListener('resize', updateHeight);
-  
-    // Cleanup event listener on component unmount
-    return () => {
-      window.removeEventListener('resize', updateHeight);
-    };
-  }, [parentDiv, matches]);
-
   return (
-    <div
-      ref={parentDiv}
-      className="relative font-GSD_Regular w-full flex flex-col bg-[#D8E2F9]"
-    >
-      <div className="md:sticky md:top-0 md:left-0 md:flex md:flex-col md:justify-between md:min-h-screen">
-        <p className="pl-6 pt-12 text-center md:text-start text-4xl md:text-5xl font-bold">
-          MEET OUR TEAM:
-        </p>
-        {matches && (
-          <img loading="lazy" className="w-[70%]" src={MOTImage} alt="image" />
-        )}
-      </div>
-      <div className="md:translate-y-[-100vh] md:w-[50%] md:place-self-end">
-        {/* Core Team Section */}
-        <div className="mb-8">
-          <h2 className="text-3xl font-bold text-center mb-6 px-6">Core Team</h2>
-          {coreTeamMembers.map((member, index) => (
-            <Suspense
-              key={index}
-              fallback={<div className="m-6 p-6 text-center">Loading...</div>}
-            >
-              <TeamMember {...member} />
-            </Suspense>
-          ))}
+    <div className="relative font-GSD_Regular w-full bg-[#D8E2F9] min-h-screen">
+      {/* Desktop Layout */}
+      <div className="hidden md:flex md:h-screen md:overflow-hidden">
+        {/* Left Side - Static */}
+        <div className="md:w-1/2 md:flex md:flex-col md:justify-between md:p-8 md:sticky md:top-0">
+          <p className="text-5xl font-bold">
+            MEET OUR TEAM:
+          </p>
+          <img loading="lazy" className="w-full max-w-[70%] self-center" src={MOTImage} alt="team illustration" />
         </div>
 
-        {/* Junior Team Section */}
-        <div className="mb-8">
-          <h2 className="text-3xl font-bold text-center mb-6 px-6">Junior Members</h2>
-          {juniorTeamMembers.map((member, index) => (
+        {/* Right Side - Scrollable */}
+        <div className="md:w-1/2 md:h-screen md:overflow-y-auto md:p-8">
+          {/* All Team Members */}
+          <div className="mb-8">
+            <h2 className="text-3xl font-bold text-center mb-6">Our Team</h2>
+            {[...coreTeamMembers, ...juniorTeamMembers].map((member, index) => (
+              <Suspense
+                key={index}
+                fallback={<div className="m-6 p-6 text-center">Loading...</div>}
+              >
+                <TeamMember {...member} />
+              </Suspense>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Mobile Layout */}
+      <div className="md:hidden flex flex-col">
+        <p className="pl-6 pt-12 text-center text-4xl font-bold">
+          MEET OUR TEAM:
+        </p>
+        
+        {/* All Team Members */}
+        <div className="mb-8 mt-8">
+          <h2 className="text-3xl font-bold text-center mb-6 px-6">Our Team</h2>
+          {[...coreTeamMembers, ...juniorTeamMembers].map((member, index) => (
             <Suspense
               key={index}
               fallback={<div className="m-6 p-6 text-center">Loading...</div>}
