@@ -11,6 +11,7 @@ import p8 from "/images/react_icon.svg";
 import p9 from "/images/programming.svg";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Link } from "react-router-dom";
+import AmongUsButton from "./AmongUsButton";
 
 const MemoizedFaRegSquare = memo(FaRegSquare);
 
@@ -222,13 +223,13 @@ const HeroSection = () => {
 
       {/* Animated Call-to-Action Button */}
       <Link to="https://gdg.community.dev/gdg-on-campus-vignans-institute-of-information-technology-visakhapatnam-india/">
-        <motion.button
-          whileHover={{ scale: 1.1 }}
-          whileTap={{ scale: 0.9 }}
-          className="h-[7vh] sm:h-[6vh] w-[35vw] sm:w-[8vw] bg-blue-500 text-white rounded-lg text-[4vw] sm:text-[1.5vw] transition-transform duration-300 ease-in-out hover:bg-blue-700"
+        <motion.div
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
+          className="transition-transform duration-300 ease-in-out"
         >
-          Join us
-        </motion.button>
+          <AmongUsButton />
+        </motion.div>
       </Link>
     </motion.div>
   );

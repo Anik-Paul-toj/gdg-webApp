@@ -8,6 +8,7 @@ import Articles from "./Articles"
 import FeedbackForm from "./Feedback"
 import IndividualPastEvent from "./IndividualPastEvent"
 import IndividualUpcomingEvent from "./IndividualUpcomingEvents"
+import AmongUsButton from "./AmongUsButton"
 
 export {
   Navbar,
@@ -19,5 +20,6 @@ export {
   Articles,
   FeedbackForm,
   IndividualPastEvent,
-  IndividualUpcomingEvent
+  IndividualUpcomingEvent,
+  AmongUsButton
 };
