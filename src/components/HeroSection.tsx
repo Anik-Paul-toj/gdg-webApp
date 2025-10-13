@@ -290,9 +290,9 @@ const HeroSection = () => {
           alt="red_circle"
           animate={{ y: [0, -12, 0] }}
           transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute -top-[30vw] sm:-top-[1.3vw] left-1/44 -translate-x-[90%] w-[85vw] sm:w-[32vw] z-10 pointer-events-none"
+          className="absolute -top-[30vw] sm:-top-[1.3vw] left-1/44 -translate-x-[90%] w-[85vw] sm:w-[32vw] z-0 pointer-events-none"
         />
-        <div className="uppercase text-[8vw] sm:text-[6vw] font-GSD_Regular leading-none mb-10 text-center">
+        <div className="relative z-10 uppercase text-[8vw] sm:text-[6vw] font-GSD_Regular leading-none mb-10 text-center">
           BPPIMT
         </div>
       </div>
