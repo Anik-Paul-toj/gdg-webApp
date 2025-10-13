@@ -193,6 +193,32 @@ export default function DecryptedText({
     };
   }, [animateOn, hasAnimated]);
 
+  // Auto-trigger animation every 3-4 seconds when animateOn is 'both'
+  useEffect(() => {
+    if (animateOn !== 'both') return;
+
+    const triggerAnimation = () => {
+      setIsHovering(true);
+      setTimeout(() => {
+        setIsHovering(false);
+        setRevealedIndices(new Set());
+      }, text.length * speed + 1000); // Wait for animation to complete + 1s pause
+    };
+
+    // Initial trigger
+    const initialTimeout = setTimeout(triggerAnimation, 1000);
+
+    // Set up interval for repeating every 3-4 seconds
+    const interval = setInterval(() => {
+      triggerAnimation();
+    }, Math.random() * 1000 + 3000); // Random between 3-4 seconds
+
+    return () => {
+      clearTimeout(initialTimeout);
+      clearInterval(interval);
+    };
+  }, [animateOn, text.length, speed]);
+
   const hoverProps =
     animateOn === 'hover' || animateOn === 'both'
       ? {
