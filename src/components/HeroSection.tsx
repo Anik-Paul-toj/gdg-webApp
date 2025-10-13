@@ -283,11 +283,11 @@ const HeroSection = () => {
       {/* Removed red crewmate and grey spaceship per request */}
 
       {/* Title Section */}
-      <div className="text-[9vw] sm:text-[7vw] flex justify-center items-center leading-none mb-0 text-center mt-20 w-[90%] sm:w-[69%] mx-auto z-10">
+      <div className="text-[11vw] sm:text-[8vw] flex justify-center items-center leading-none mb-0 text-center mt-6 w-[92%] sm:w-[72%] mx-auto z-10">
         {titleLetters.map((item, index) => (
           <span
             key={index}
-            className={`${item.color} ${boldLetters[index] ? "font-bold" : ""}`}
+            className={`${item.color} ${boldLetters[index] ? "font-extrabold" : "font-medium"}`}
             style={{ letterSpacing: "0.05em" }}
           >
             {item.letter}
@@ -302,9 +302,9 @@ const HeroSection = () => {
           alt="red_circle"
           animate={{ y: [0, -12, 0] }}
           transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute -top-[30vw] sm:-top-[1.3vw] left-1/44 -translate-x-[90%] w-[85vw] sm:w-[32vw] z-0 pointer-events-none"
+          className="absolute -top-[34vw] sm:-top-[2vw] left-1/44 -translate-x-[90%] w-[110vw] sm:w-[40vw] z-0 pointer-events-none"
         />
-        <div className="relative z-10 uppercase text-[8vw] sm:text-[6vw] font-GSD_Regular leading-none mb-10 text-center">
+        <div className="relative z-10 uppercase text-[10vw] sm:text-[8vw] font-GSD_Regular leading-none mb-10 text-center font-extrabold">
           BPPIMT
         </div>
       </div>
