@@ -1,20 +1,60 @@
-import HimaPic from "../assets/hima.jpg";
-import SujithPic from "../assets/sujith.jpg";
-import VarunPic from "../assets/varun.jpeg";
-import GaneshPic from "../assets/ganesh.jpeg";
-import DurgeshPic from "../assets/durgesh.jpeg";
-import NikhilPic from "../assets/nikhil.jpeg";
-import SowmyaPic from "../assets/sowmya.jpg";
-import KoushikPic from "../assets/koushik.jpeg";
-import SidharthPic from "../assets/sidharth.jpeg";
-import RagavendraPic from "../assets/raghavendra.jpeg";
-import AshrithPic from "../assets/ashrith.jpg";
-import TejeshPic from "../assets/tejesh.jpg";
-import ShirinPic from "../assets/shirin.jpeg";
-import GiriPic from "../assets/giri.jpg";
-import VarshithaPic from "../assets/varshitha.jpg";
-import VivekPic from "../assets/vivek.jpg";
-import ThanushaPic from "../assets/thanusha.jpg";
+// Organizer
+import ProtyoyPic from "../assets/Profile image/Protyoy.jpeg";
+
+// AI/ML Team
+import SamimaPic from "../assets/Profile image/photo - Samima Nasrin.jpeg";
+import ParthitaPic from "../assets/Profile image/IMG_20251008_191600_672 - PARTHITA CSE3086.jpg";
+import SayanPic from "../assets/Profile image/IMG_20240620_114242 - Sayan Jana.jpg";
+import SinjiniPic from "../assets/Profile image/WhatsApp Image 2025-10-08 at 8.43.33 PM - Sinjini Ghosal.jpeg";
+import RaktikPic from "../assets/Profile image/photo - Raktik Ghosh.jpg";
+import KomalPic from "../assets/Profile image/SAVE_20250903_224926 - Komal Team - Littlespark.jpg";
+import SandipanPic from "../assets/Profile image/Screenshot 2025-10-09 233717 - SANDIPAN CSE3123.png";
+
+// Cloud Team
+import SagnikNayekPic from "../assets/Profile image/jpg_pic_-_Sagnik_Nayek.jpg";
+import DebolinaPic from "../assets/Profile image/IMG_20251008_022515_130 - Debolina.webp";
+import AaryanPic from "../assets/Profile image/IMG-20251008-WA0016 - Aaryan Kumar.jpg";
+import SaikatPic from "../assets/Profile image/ssss - Saikat Mondal.jpeg";
+import AmbishPic from "../assets/Profile image/Profile_pic - Ambrish Tiwari.png";
+import KingshukPic from "../assets/Profile image/IMG_20251003_021557 - KINGSHUK ADHIKARI CSE4162.jpg";
+import SantorshiPic from "../assets/Profile image/IMG-20250823-WA0076 - Santorshi Ghosh.jpg";
+import PranoyPic from "../assets/Profile image/my_pfp_2_-_Pranoy_Paul.jpg";
+
+// Design Team
+import PriyashaPic from "../assets/Profile image/20250926_122536_1_-_PRIYASHA_CSE3095.jpg";
+import DebopriyaPic from "../assets/Profile image/20250927_144618_-_DEBOPRIYA_MULLICK.jpg";
+import SuchetaPic from "../assets/Profile image/IMG_20251009_220636 - Sucheta.jpg";
+import GauravPic from "../assets/Profile image/IMG-20250619-WA0003(1) - Gaurav Kumar.jpg";
+import OliviaPic from "../assets/Profile image/me pink - OLIVIA SIKDER.jpg";
+import AniketGhoshPic from "../assets/Profile image/1000223869 - Aniket Ghosh.jpg";
+import ShreyaPic from "../assets/Profile image/IMG_20241209_203810 - Shreya Jha.jpg";
+
+// Management Team
+import AharnaPic from "../assets/Profile image/PXL_20240712_083420696.MP - AHARNA CHATTERJEE.jpg";
+import RahulPic from "../assets/Profile image/IMG20250619134603-1 - Rahul Kumar.jpg";
+import SnehaPatraPic from "../assets/Profile image/pfp - Sneha Patra.jpg";
+import AnkitaGiriPic from "../assets/Profile image/IMG-20251008-WA0016 - Ankita Giri.jpg";
+import HimobantaPic from "../assets/Profile image/IMG-20251006-WA0010 - Himobanta Dutta.jpg";
+import DevashiPic from "../assets/Profile image/Devashi_Photo - Devashi Mishra.jpg";
+import AnkitaAmanPic from "../assets/Profile image/IMG_20241120_103411_579 - Ankita Aman.webp";
+import PranayPic from "../assets/Profile image/Untitled design (7) - Pranay Chatterjee.png";
+
+// Marketing Team
+import AdrishPic from "../assets/Profile image/IMG_20251007_233205 - Adrish Basak.jpg";
+import AadiptoPic from "../assets/Profile image/my pic - Aadipto Ghosh.jpg";
+import SushilPic from "../assets/Profile image/IMG-20250703-WA0043 - Sushil Sharma.jpg";
+import JunaidPic from "../assets/Profile image/IMG_20251008_093658 - Junaid Mollah.jpg";
+import AniketDePic from "../assets/Profile image/WhatsApp Image 2025-10-08 at 10.59.04 - Aniket De.jpeg";
+import SnehaRoyPic from "../assets/Profile image/SNEHA - Usuf Shaikh.jpg";
+
+// Tech Team
+import PriyunshuPic from "../assets/Profile image/20251006_120753 - Sunlight.jpg";
+import OwaisPic from "../assets/Profile image/Screenshot_20251007_232103_Gallery - Md Owais Farhan Akhter.jpg";
+import SagnikMaitraPic from "../assets/Profile image/GDG PFP - Sagnik Maitra.jpg";
+import WasimPic from "../assets/Profile image/IMG_20241213_195723 - Wasim Showan.jpg";
+import SubhroPic from "../assets/Profile image/IMG_20251007_232200 - Subhro Maitra.jpg";
+import AnikPic from "../assets/Profile image/WhatsApp Image 2025-10-09 at 17.08.52_789a273b - ANIK CSE3027.jpg";
+import OotsoPic from "../assets/Profile image/IMG_20231016_091948_379 - Ootso Dhar chowdhury.jpg";
 
 export interface TeamMemberData {
   MemberName: string;
@@ -26,145 +66,377 @@ export interface TeamMemberData {
 }
 
 export const teamMembers: TeamMemberData[] = [
-  // Core Team - 7 members
+  // Organizer
   {
     MemberName: "Protyoy Bhandary",
     Role: "GDG OnCampus Organizer",
-    Image: HimaPic,
-    GithubLink: "https://github.com/himavarshini28",
-    LinkedinLink: "https://www.linkedin.com/in/himavarshini-mahapatruni-285121269/",
+    Image: ProtyoyPic,
+    GithubLink: "https://github.com/protyoy",
+    LinkedinLink: "https://www.linkedin.com/in/protyoy-bhandary/",
     isCore: true,
   },
-  {
-    MemberName: "Anik Paul",
-    Role: "Tech Lead",
-    Image: VarunPic,
-    GithubLink: "https://github.com/Padala-Varun",
-    LinkedinLink: "https://www.linkedin.com/in/padala-venkata-sai-varun-kumar-37b844291/",
-    isCore: true,
-  },
-  {
-    MemberName: "Aniket De",
-    Role: "Marketing Lead",
-    Image: SujithPic,
-    GithubLink: "https://github.com/Sujith-Srikar",
-    LinkedinLink: "https://www.linkedin.com/in/sujith-srikar/",
-    isCore: true,
-  },
-  {
-    MemberName: "Sneha Patra",
-    Role: "Management Lead",
-    Image: GiriPic,
-    GithubLink: "https://github.com/girikrishnajetti",
-    LinkedinLink: "https://www.linkedin.com/in/giri-krishna-365ab9271",
-    isCore: true,
-  },
+
+  // AI/ML Team
   {
     MemberName: "Parthita Chattopadhyay",
-    Role: "AI/ML Lead",
-    Image: KoushikPic,
-    GithubLink: "https://github.com/kskkoushik",
-    LinkedinLink: "https://www.linkedin.com/in/kskkoushik135/",
+    Role: "AI/ML Team Lead",
+    Image: ParthitaPic,
+    GithubLink: "https://github.com/parthita",
+    LinkedinLink: "https://www.linkedin.com/in/parthita-chattopadhyay/",
     isCore: true,
   },
   {
-    MemberName: "Debopriya Mullick",
-    Role: "Design Lead",
-    Image: AshrithPic,
-    GithubLink: "https://github.com/ashrith24",
-    LinkedinLink: "https://www.linkedin.com/in/srinivasa-ashrith-b-20388826b",
+    MemberName: "Samima Nasrin",
+    Role: "AI/ML Team - Core Member",
+    Image: SamimaPic,
+    GithubLink: "https://github.com/samima",
+    LinkedinLink: "https://www.linkedin.com/in/samima-nasrin/",
     isCore: true,
   },
+  {
+    MemberName: "Komal Kumari",
+    Role: "AI/ML Team - Core Member",
+    Image: KomalPic,
+    GithubLink: "https://github.com/komal",
+    LinkedinLink: "https://www.linkedin.com/in/komal-kumari/",
+    isCore: true,
+  },
+  {
+    MemberName: "Sandipan Nayek",
+    Role: "AI/ML Team - Core Member",
+    Image: SandipanPic,
+    GithubLink: "https://github.com/sandipan",
+    LinkedinLink: "https://www.linkedin.com/in/sandipan-nayek/",
+    isCore: true,
+  },
+  {
+    MemberName: "Sayan Jana",
+    Role: "AI/ML Team - Junior Member",
+    Image: SayanPic,
+    GithubLink: "https://github.com/sayan",
+    LinkedinLink: "https://www.linkedin.com/in/sayan-jana/",
+    isCore: false,
+  },
+  {
+    MemberName: "Sinjini Ghosal",
+    Role: "AI/ML Team - Junior Member",
+    Image: SinjiniPic,
+    GithubLink: "https://github.com/sinjini",
+    LinkedinLink: "https://www.linkedin.com/in/sinjini-ghosal/",
+    isCore: false,
+  },
+  {
+    MemberName: "Raktik Ghosh",
+    Role: "AI/ML Team - Junior Member",
+    Image: RaktikPic,
+    GithubLink: "https://github.com/raktik",
+    LinkedinLink: "https://www.linkedin.com/in/raktik-ghosh/",
+    isCore: false,
+  },
+
+  // Cloud Team
   {
     MemberName: "Saikat Mondal",
-    Role: "Cloud Lead",
-    Image: RagavendraPic,
-    GithubLink: "https://github.com/Raghava1329",
-    LinkedinLink: "https://www.linkedin.com/in/avula-ragavendra-ba1276266",
+    Role: "Cloud Team Lead",
+    Image: SaikatPic,
+    GithubLink: "https://github.com/saikat",
+    LinkedinLink: "https://www.linkedin.com/in/saikat-mondal/",
     isCore: true,
   },
-  // Junior Members
   {
-    MemberName: "Sri Ganesh",
-    Role: "CP / DSA Lead",
-    Image: GaneshPic,
-    GithubLink: "https://github.com/sri-ganeshk",
-    LinkedinLink: "https://www.linkedin.com/in/sri-ganesh-k-5706ab269/",
+    MemberName: "Sagnik Nayek",
+    Role: "Cloud Team - Core Member",
+    Image: SagnikNayekPic,
+    GithubLink: "https://github.com/sagniknayek",
+    LinkedinLink: "https://www.linkedin.com/in/sagnik-nayek/",
+    isCore: true,
+  },
+  {
+    MemberName: "Ambrish Tiwari",
+    Role: "Cloud Team - Core Member",
+    Image: AmbishPic,
+    GithubLink: "https://github.com/ambrish",
+    LinkedinLink: "https://www.linkedin.com/in/ambrish-tiwari/",
+    isCore: true,
+  },
+  {
+    MemberName: "Pranoy Paul",
+    Role: "Cloud Team - Core Member",
+    Image: PranoyPic,
+    GithubLink: "https://github.com/pranoy",
+    LinkedinLink: "https://www.linkedin.com/in/pranoy-paul/",
+    isCore: true,
+  },
+  {
+    MemberName: "Debolina Dey",
+    Role: "Cloud Team - Junior Member",
+    Image: DebolinaPic,
+    GithubLink: "https://github.com/debolina",
+    LinkedinLink: "https://www.linkedin.com/in/debolina-dey/",
     isCore: false,
   },
   {
-    MemberName: "Durgesh",
-    Role: "CP / DSA Lead",
-    Image: DurgeshPic,
-    GithubLink: "https://github.com/bot-durgesh",
-    LinkedinLink: "https://www.linkedin.com/in/ankoji-durgesh-877a032a1/",
+    MemberName: "Aaryan Kumar",
+    Role: "Cloud Team - Junior Member",
+    Image: AaryanPic,
+    GithubLink: "https://github.com/aaryan",
+    LinkedinLink: "https://www.linkedin.com/in/aaryan-kumar/",
     isCore: false,
   },
   {
-    MemberName: "Guru Nikhil",
-    Role: "Web Development Lead",
-    Image: NikhilPic,
-    GithubLink: "https://github.com/MGuruNikhil",
-    LinkedinLink: "https://www.linkedin.com/in/gurunikhilm/",
+    MemberName: "Kingshuk Adhikari",
+    Role: "Cloud Team - Junior Member",
+    Image: KingshukPic,
+    GithubLink: "https://github.com/kingshuk",
+    LinkedinLink: "https://www.linkedin.com/in/kingshuk-adhikari/",
     isCore: false,
   },
   {
-    MemberName: "Sowmya",
-    Role: "Web Development Lead",
-    Image: SowmyaPic,
-    GithubLink: "https://github.com/m-sowmya7",
-    LinkedinLink: "https://www.linkedin.com/in/sowmya-musti-531715257/",
+    MemberName: "Santorshi Ghosh",
+    Role: "Cloud Team - Junior Member",
+    Image: SantorshiPic,
+    GithubLink: "https://github.com/santorshi",
+    LinkedinLink: "https://www.linkedin.com/in/santorshi-ghosh/",
+    isCore: false,
+  },
+
+  // Design Team
+  {
+    MemberName: "Debopriya Mullick",
+    Role: "Design Team Lead",
+    Image: DebopriyaPic,
+    GithubLink: "https://github.com/debopriya",
+    LinkedinLink: "https://www.linkedin.com/in/debopriya-mullick/",
+    isCore: true,
+  },
+  {
+    MemberName: "Priyasha Das",
+    Role: "Design Team - Core Member",
+    Image: PriyashaPic,
+    GithubLink: "https://github.com/priyasha",
+    LinkedinLink: "https://www.linkedin.com/in/priyasha-das/",
+    isCore: true,
+  },
+  {
+    MemberName: "Gaurav Kumar",
+    Role: "Design Team - Core Member",
+    Image: GauravPic,
+    GithubLink: "https://github.com/gaurav",
+    LinkedinLink: "https://www.linkedin.com/in/gaurav-kumar/",
+    isCore: true,
+  },
+  {
+    MemberName: "Olivia Sikder",
+    Role: "Design Team - Core Member",
+    Image: OliviaPic,
+    GithubLink: "https://github.com/olivia",
+    LinkedinLink: "https://www.linkedin.com/in/olivia-sikder/",
+    isCore: true,
+  },
+  {
+    MemberName: "Aniket Ghosh",
+    Role: "Design Team - Core Member",
+    Image: AniketGhoshPic,
+    GithubLink: "https://github.com/aniketghosh",
+    LinkedinLink: "https://www.linkedin.com/in/aniket-ghosh/",
+    isCore: true,
+  },
+  {
+    MemberName: "Shreya Jha",
+    Role: "Design Team - Core Member",
+    Image: ShreyaPic,
+    GithubLink: "https://github.com/shreya",
+    LinkedinLink: "https://www.linkedin.com/in/shreya-jha/",
+    isCore: true,
+  },
+  {
+    MemberName: "Sucheta Maity",
+    Role: "Design Team - Junior Member",
+    Image: SuchetaPic,
+    GithubLink: "https://github.com/sucheta",
+    LinkedinLink: "https://www.linkedin.com/in/sucheta-maity/",
+    isCore: false,
+  },
+
+  // Management Team
+  {
+    MemberName: "Sneha Patra",
+    Role: "Management Team Lead",
+    Image: SnehaPatraPic,
+    GithubLink: "https://github.com/sneha",
+    LinkedinLink: "https://www.linkedin.com/in/sneha-patra/",
+    isCore: true,
+  },
+  {
+    MemberName: "Pranay Chatterjee",
+    Role: "Management Team Lead",
+    Image: PranayPic,
+    GithubLink: "https://github.com/pranay",
+    LinkedinLink: "https://www.linkedin.com/in/pranay-chatterjee/",
+    isCore: true,
+  },
+  {
+    MemberName: "Aharna Chatterjee",
+    Role: "Management Team - Core Member",
+    Image: AharnaPic,
+    GithubLink: "https://github.com/aharna",
+    LinkedinLink: "https://www.linkedin.com/in/aharna-chatterjee/",
+    isCore: true,
+  },
+  {
+    MemberName: "Rahul Kumar",
+    Role: "Management Team - Core Member",
+    Image: RahulPic,
+    GithubLink: "https://github.com/rahul",
+    LinkedinLink: "https://www.linkedin.com/in/rahul-kumar/",
+    isCore: true,
+  },
+  {
+    MemberName: "Ankita Giri",
+    Role: "Management Team - Core Member",
+    Image: AnkitaGiriPic,
+    GithubLink: "https://github.com/ankitagiri",
+    LinkedinLink: "https://www.linkedin.com/in/ankita-giri/",
+    isCore: true,
+  },
+  {
+    MemberName: "Himobanta Dutta",
+    Role: "Management Team - Core Member",
+    Image: HimobantaPic,
+    GithubLink: "https://github.com/himobanta",
+    LinkedinLink: "https://www.linkedin.com/in/himobanta-dutta/",
+    isCore: true,
+  },
+  {
+    MemberName: "Devashi Mishra",
+    Role: "Management Team - Core Member",
+    Image: DevashiPic,
+    GithubLink: "https://github.com/devashi",
+    LinkedinLink: "https://www.linkedin.com/in/devashi-mishra/",
+    isCore: true,
+  },
+  {
+    MemberName: "Ankita Aman",
+    Role: "Management Team - Core Member",
+    Image: AnkitaAmanPic,
+    GithubLink: "https://github.com/ankitaaman",
+    LinkedinLink: "https://www.linkedin.com/in/ankita-aman/",
+    isCore: true,
+  },
+
+  // Marketing Team
+  {
+    MemberName: "Aniket De",
+    Role: "Marketing Team Lead",
+    Image: AniketDePic,
+    GithubLink: "https://github.com/aniket",
+    LinkedinLink: "https://www.linkedin.com/in/aniket-de/",
+    isCore: true,
+  },
+  {
+    MemberName: "Sushil Sharma",
+    Role: "Marketing Team Lead",
+    Image: SushilPic,
+    GithubLink: "https://github.com/sushil",
+    LinkedinLink: "https://www.linkedin.com/in/sushil-sharma/",
+    isCore: true,
+  },
+  {
+    MemberName: "Adrish Basak",
+    Role: "Marketing Team - Core Member",
+    Image: AdrishPic,
+    GithubLink: "https://github.com/adrish",
+    LinkedinLink: "https://www.linkedin.com/in/adrish-basak/",
+    isCore: true,
+  },
+  {
+    MemberName: "Junaid Mollah",
+    Role: "Marketing Team - Core Member",
+    Image: JunaidPic,
+    GithubLink: "https://github.com/junaid",
+    LinkedinLink: "https://www.linkedin.com/in/junaid-mollah/",
+    isCore: true,
+  },
+  {
+    MemberName: "Aadipto Ghosh",
+    Role: "Marketing Team - Junior Member",
+    Image: AadiptoPic,
+    GithubLink: "https://github.com/aadipto",
+    LinkedinLink: "https://www.linkedin.com/in/aadipto-ghosh/",
     isCore: false,
   },
   {
-    MemberName: "Sidharth",
-    Role: "Android Lead",
-    Image: SidharthPic,
-    GithubLink: "https://github.com/elitedeveloper05",
-    LinkedinLink: "https://www.linkedin.com/in/elitedeveloper05",
+    MemberName: "Sneha Roy",
+    Role: "Marketing Team - Junior Member",
+    Image: SnehaRoyPic,
+    GithubLink: "https://github.com/sneharoy",
+    LinkedinLink: "https://www.linkedin.com/in/sneha-roy/",
+    isCore: false,
+  },
+
+  // Tech Team
+  {
+    MemberName: "Anik Paul",
+    Role: "Tech Team Lead",
+    Image: AnikPic,
+    GithubLink: "https://github.com/Anik-Paul-toj",
+    LinkedinLink: "https://www.linkedin.com/in/anik-paul/",
+    isCore: true,
+  },
+  {
+    MemberName: "Priyunshu Saha",
+    Role: "Tech Team - Core Member",
+    Image: PriyunshuPic,
+    GithubLink: "https://github.com/priyunshu",
+    LinkedinLink: "https://www.linkedin.com/in/priyunshu-saha/",
+    isCore: true,
+  },
+  {
+    MemberName: "Wasim Showan",
+    Role: "Tech Team - Core Member",
+    Image: WasimPic,
+    GithubLink: "https://github.com/wasim",
+    LinkedinLink: "https://www.linkedin.com/in/wasim-showan/",
+    isCore: true,
+  },
+  {
+    MemberName: "Ootso Dharchowdhury",
+    Role: "Tech Team - Core Member",
+    Image: OotsoPic,
+    GithubLink: "https://github.com/ootso",
+    LinkedinLink: "https://www.linkedin.com/in/ootso-dharchowdhury/",
+    isCore: true,
+  },
+  {
+    MemberName: "Md Owais Farhan Akhter",
+    Role: "Tech Team - Junior Member",
+    Image: OwaisPic,
+    GithubLink: "https://github.com/owais",
+    LinkedinLink: "https://www.linkedin.com/in/owais-farhan/",
     isCore: false,
   },
   {
-    MemberName: "Tejesh",
-    Role: "Graphic Design Lead",
-    Image: TejeshPic,
-    GithubLink: "https://github.com/tejesh2709",
-    LinkedinLink: "https://www.linkedin.com/in/mylapalli-tejesh-b1a174270",
+    MemberName: "Sagnik Maitra",
+    Role: "Tech Team - Junior Member",
+    Image: SagnikMaitraPic,
+    GithubLink: "https://github.com/sagnikmaitra",
+    LinkedinLink: "https://www.linkedin.com/in/sagnik-maitra/",
     isCore: false,
   },
   {
-    MemberName: "Shirin",
-    Role: "Video Editing Lead",
-    Image: ShirinPic,
-    GithubLink: "https://github.com/SHIRIN-WAFIQAH-M4",
-    LinkedinLink: "https://www.linkedin.com/in/shirin-wafiqah-563a8a292",
-    isCore: false,
-  },
-  {
-    MemberName: "Varshitha",
-    Role: "Event Management Lead",
-    Image: VarshithaPic,
-    GithubLink: "https://github.com/varshithalalam",
-    LinkedinLink: "https://www.linkedin.com/in/varshitha-lalam-784533270",
-    isCore: false,
-  },
-  {
-    MemberName: "Vivek Vardhan",
-    Role: "Content Writing Lead",
-    Image: VivekPic,
-    GithubLink: "https://github.com/vivek-310",
-    LinkedinLink: "https://www.linkedin.com/in/vivek-vardhan-chinni-418843268/",
-    isCore: false,
-  },
-  {
-    MemberName: "Thanusha",
-    Role: "Content Writing Lead",
-    Image: ThanushaPic,
-    GithubLink: "https://github.com/thanusha-korada",
-    LinkedinLink: "https://www.linkedin.com/in/thanusha-korada-55b2642b2",
+    MemberName: "Subhro Maitra",
+    Role: "Tech Team - Junior Member",
+    Image: SubhroPic,
+    GithubLink: "https://github.com/subhro",
+    LinkedinLink: "https://www.linkedin.com/in/subhro-maitra/",
     isCore: false,
   },
 ];
 
 export const coreTeamMembers = teamMembers.filter(member => member.isCore);
 export const juniorTeamMembers = teamMembers.filter(member => !member.isCore);
+
+// For Home Page - Only Organizer and Team Leads
+export const leadsAndOrganizer = teamMembers.filter(member => 
+  member.Role.includes("Lead") || member.Role.includes("Organizer")
+);

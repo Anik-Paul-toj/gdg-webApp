@@ -1,6 +1,6 @@
 import { lazy, Suspense } from "react";
 import { useNavigate } from "react-router-dom";
-import { coreTeamMembers } from "../data/team";
+import { leadsAndOrganizer } from "../data/team";
 import Particles from "./Particles";
 
 const TeamMember = lazy(() => import("../components/TeamMember"));
@@ -27,11 +27,11 @@ const TeamSection = () => {
       {/* Content */}
       <div className="relative z-10 container mx-auto px-6">
         <p className="text-center text-4xl md:text-5xl font-bold mb-8 text-white">
-          MEET OUR CORE TEAM
+          MEET OUR TEAM
         </p>
         
         <div className="w-full">
-          {coreTeamMembers.map((member, index) => (
+          {leadsAndOrganizer.map((member, index) => (
             <Suspense
               key={index}
               fallback={<div className="m-6 p-6 text-center">Loading...</div>}
